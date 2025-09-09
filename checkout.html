@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+ <link href="images/favicon.png" rel="icon" type="image/x-icon">
+  <!-- ========== fonts ========== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <!-- ========= ============ ==========-->
+  <!-- ========== fontawesome ========== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- ========= ============ ==========-->
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- style CSS -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+ <!-- header start -->
+  <header class="header">
+    <div class="container">
+      <!-- Navigation (used for both desktop and mobile) -->
+      <div class="menu">
+        <nav class="nav" id="navMenu">
+          <!-- Close icon (only visible on mobile) -->
+          <button class="close-btn" onclick="toggleMenu()">
+            <i class="fas fa-times"></i>
+          </button>
+            <ul>
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <!-- Logo -->
+        <div class="logo">
+          <a href="index.html"><img src="images/logo.svg" alt="logo" /></a>
+        </div>
+        <!-- Icons and Menu Toggle -->
+        <div class="icons">
+          <a href="user.html" class="search"> <i class="fa-regular fa-user"></i> </a>
+          <div class="cart-wrapper">
+            <a href="cart.html"><img src="images/shopbag.svg" alt="shopping bag" /></a>
+            <span class="badge">0</span>
+          </div>
+          <button class="menu-toggle" onclick="toggleMenu()" id="menuBtn">
+            <i class="fas fa-bars" id="menuIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- header end -->
+  <!-- hero start -->
+  <section class="banner">
+    <div class="container">
+      <div class="sec_row">
+        <div class="content-breadcrumb">
+          <h2 class="heading02"> Checkout </h2>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> /
+            <span>checkout</span>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- hero end -->
+  <section class="section-checkout">
+    <div class="container">
+      <div class="sec_row">
+        <div class="sec_left left-content">
+          <form id="checkoutForm">
+            <div class="form_left">
+              <h5 class="uni-module-heading">Contact Information</h5>
+              <div class="form-c">
+                <div class="form-group">
+                   <label for="email">Email</label>
+                  <input type="email" id="email-c" name="email" placeholder="Enter your email id">
+                 
+                </div>
+                <div class="form-group">
+                     <label for="phone">Phone</label>
+                  <input type="tel" name="phone" id="phone" placeholder="Enter your mobile number">
+               
+                </div>
+              </div>
+            </div>
+            <div class="form_left">
+              <h5 class="uni-module-heading">Shipping Address</h5>
+              <div class="form-c">
+                <div class="form-group-flex">
+                  <div class="form-group"> <label for="fname">First Name</label>
+                    <input type="text" name="fname" id="fname" placeholder="Enter your first name">
+
+                  </div>
+                  <div class="form-group"><label for="lname">Last Name</label>
+                    <input type="text" name="lname" id="lname" placeholder="Enter your first lastname">
+
+                  </div>
+                </div>
+                <div class="form-group"> <label for="address">Address</label>
+                  <input type="text" id="address" name="address" placeholder="Enter your address">
+
+                </div>
+                <div class="form-group-flex">
+                  <div class="form-group">
+                    <select class="select__input" name="country" id="country-selector">
+                      <option value="">Select Country</option>
+                      <option value="IT">Italy</option>
+                      <option value="UK">United Kingdom</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <select class="select__input" name="city" id="city-selector">
+                      <option value="">City</option>
+                      <option value="IT">Italy</option>
+                      <option value="UK">United Kingdom</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group-flex">
+                  <div class="form-group">
+                    <select class="select__input" name="state" id="state-selector">
+                      <option value="">Select State</option>
+                      <option value="AL">Alabama</option>
+                      <option value="AK">Alaska</option>
+                    </select>
+                  </div>
+                  <div class="form-group"> 
+                    <input type="text" name="po" id="po" placeholder="Postal Code">
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="bill_address">Payment method</h3>
+            <p class="payment_option">All transaction are secured and encrypted
+            </p>
+            <div class="form-f">
+              <div class="lbt lbt-flex">
+                <label>
+                  <input type="radio" name="cred" checked=""> Credit Card
+                </label>
+                <div class="uni-theme-cc-icons"><img src="images/visa-cart.svg" alt="VISA"></div>
+              </div>
+              <div class="billing-form">
+                <div>
+                  <div class="form-c">
+                    <div class="form-group"> <label for="crdtnum">Credit Card Number</label>
+                      <input type="text" placeholder="Enter your credit card number" name="cardnumber" class="credit_num">
+
+                      <span class="icon"><i class="fa-solid fa-lock"></i></span>
+                    </div>
+                    <div class="form-group"> <label for="namecard">Name on Card</label>
+                      <input type="text" name="cardname" placeholder="Enter your name on card">
+
+                    </div>
+
+                    <div class="form-group-flex">
+                      <div class="form-group"> <label for="mmyy">MM/YY</label>
+                        <input id="mmyy" maxlength="100" type="text" name="mmyy" placeholder="Enter expiery date">
+
+                      </div>
+                      <div class="form-group"> <label for="cvv">CVV</label>
+                        <input id="cvv" name="cvv" data-vv-as="cvv" data-vv-name="cvv" maxlength="4" type="text"
+                          class="cvv" placeholder="CVV number">
+                       
+                        <span class="cvv-q-cll">
+                          <div class="cvv-q-cll-pop">
+                            <div class="cvv-q-cll-pop-in">
+                              <div class="cvv-q-cll-pop-col">
+                                <img src="images/card-front.png" alt="">
+                                <h4>Visa &amp; Mastercard</h4>
+                                <p>The 3-digit security code located on the back of the
+                                  card, to the right of the signature.</p>
+                              </div>
+                              <div class="cvv-q-cll-pop-col">
+                                <img src="images/card-back.png" alt="">
+                                <h4>American Express</h4>
+                                <p>The 4-digit security code is on the front, top-right of
+                                  the card number.</p>
+                              </div>
+                            </div>
+                          </div>
+                          <span class="icon icon-cvv"><i class="fa-solid fa-circle-question"></i></span>
+                        </span>
+
+                      </div>
+                    </div>
+
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group disclaimer">
+              <input type="checkbox" name="terms" value="1">
+              <p> I accept the terms </p>
+
+            </div>
+            <button class="btn_primary checkout" id="checkout_btn">CHECK OUT</button>
+            <div class="border-left"></div>
+          </form>
+        </div>
+
+        <div class="sec_right right-side-section">
+          <div class="summery-nav" id="summery-nav">
+            <div>
+              Review Order
+              <i class="fas fa-angle-down"></i>
+            </div>
+            <div><span><span>$</span><span>159.89</span></span>
+            </div>
+          </div>
+          <div class="detail-price" id="detail-price">
+
+            <ul class="cart-pro-list cart-pro-list-new">
+
+            </ul>
+
+            <ul class="cart-pro-list cart-pro-list-new subtotal">
+
+            </ul>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- jQuery -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- jQuery Validation Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+  <!-- Optional: Additional methods for validation (e.g., credit card, phone) -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/additional-methods.min.js"></script>
+
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+      const cartListContainer = document.querySelector(".cart-pro-list.cart-pro-list-new");
+      const subtotalList = document.querySelector(".subtotal");
+      const summaryNavPrice = document.querySelector("#summery-nav span span:last-child");
+
+      if (!cartItems.length) {
+        cartListContainer.innerHTML = "<li>No items in the cart.</li>";
+        subtotalList.style.display = "none";
+        return;
+      }
+
+      // Clear existing sample product
+      cartListContainer.innerHTML = "";
+
+      let subtotal = 0;
+
+      cartItems.forEach(item => {
+        const price = parseFloat(item.price) || 0;
+        subtotal += price;
+
+        const itemHTML = `
+        <li class="uni-cart-product">
+          <div class="list-pro-image-cell">
+            <div class="pro-q uni-cart-item-qty">${item.quantity}</div> 
+            <img src="${item.image}" alt="product-image">
+          </div>
+          <div class="list-value-details">
+            <div class="uni-cart-product-title">
+              ${item.name} <br>
+              <span>
+                ${item.purity || ""}${item.purity ? " / " : ""}
+                ${item.length || ""}${item.length ? " / " : ""}
+                ${item.weight || ""}
+              </span>
+            </div>
+            <div class="list-pro-price"><span>$</span><span> ${price.toFixed(2)} </span></div>
+          </div>
+        </li>
+      `;
+
+        cartListContainer.innerHTML += itemHTML;
+      });
+
+      // Update subtotal and grand total
+      const subtotalHTML = `
+      <li class="uni-cart-product">
+        <div class="list-value-details">
+          <div class="uni-cart-product-title text-dark">Subtotal</div>
+          <div class="list-pro-price text-dark"><span>$</span><span>${subtotal.toFixed(2)}</span></div>
+        </div>
+      </li>
+      <li class="uni-cart-product">
+        <div class="list-value-details">
+          <div class="grand-total-title">Grand Total</div>
+          <div class="grand-total-price"><span>$</span><span>${subtotal.toFixed(2)}</span></div>
+        </div>
+      </li>
+    `;
+
+      subtotalList.innerHTML = subtotalHTML;
+
+      // Update price in #summery-nav
+      summaryNavPrice.textContent = subtotal.toFixed(2);
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const summaryNav = document.getElementById("summery-nav");
+      const detailPrice = document.getElementById("detail-price");
+
+      summaryNav.addEventListener("click", function (event) {
+        event.stopPropagation();
+        detailPrice.style.display = detailPrice.style.display === "block" ? "none" : "block";
+      });
+
+      // document.addEventListener("click", function () {
+      //     detailPrice.style.display = "none";
+      // });
+
+      detailPrice.addEventListener("click", function (event) {
+        event.stopPropagation();
+      });
+    });
+
+    $(document).ready(function () {
+      // Initialize the validation plugin on your form
+      $("#checkoutForm").validate({
+        rules: {
+          email: {
+            required: true,
+            email: true // Ensures valid email format
+          },
+          phone: {
+            required: true,
+            pattern: /^\+?[0-9\s\-\(\)]{7,20}$/
+          },
+          fname: {
+            required: true,
+            minlength: 2
+          },
+          lname: {
+            required: true,
+            minlength: 2
+          },
+          address: {
+            required: true,
+            minlength: 5
+          },
+          country: {
+            required: true
+          },
+          city: {
+            required: true
+          },
+          state: {
+            required: true
+          },
+          po: {
+            required: true,
+            digits: true, // Postal code usually digits
+            minlength: 3
+          },
+          cardnumber: {
+            required: true,
+            creditcard: true // Validates as a credit card number
+          },
+          cardname: {
+            required: true,
+            minlength: 3
+          },
+          mmyy: {
+            required: true,
+            pattern: /^(0[1-9]|1[0-2])\/\d{2}$/ // MM/YY format
+          },
+          cvv: {
+            required: true,
+            digits: true,
+            minlength: 3,
+            maxlength: 4
+          },
+          terms: {
+            required: true // Ensures the checkbox is checked
+          }
+        },
+        messages: {
+          email: {
+            required: "Please enter your email address.",
+            email: "Please enter a valid email address."
+          },
+          phone: {
+            required: "Please enter your phone number.",
+            digits: "Please enter only digits for your phone number.",
+            minlength: "Phone number must be at least 10 digits long.",
+            maxlength: "Phone number cannot exceed 15 digits."
+          },
+          fname: {
+            required: "Please enter your first name.",
+            minlength: "First name must be at least 2 characters."
+          },
+          lname: {
+            required: "Please enter your last name.",
+            minlength: "Last name must be at least 2 characters."
+          },
+          address: {
+            required: "Please enter your address.",
+            minlength: "Address must be at least 5 characters."
+          },
+          country: {
+            required: "Please select your country."
+          },
+          city: {
+            required: "Please select your city."
+          },
+          state: {
+            required: "Please select your state."
+          },
+          po: {
+            required: "Please enter your postal code.",
+            digits: "Please enter only digits for your postal code.",
+            minlength: "Postal code must be at least 3 digits."
+          },
+          cardnumber: {
+            required: "Please enter your credit card number.",
+            creditcard: "Please enter a valid credit card number."
+          },
+          cardname: {
+            required: "Please enter the name on the card.",
+            minlength: "Name on card must be at least 3 characters."
+          },
+          mmyy: {
+            required: "Please enter the expiration date (MM/YY).",
+            pattern: "Please enter a valid MM/YY format (e.g., 12/25)."
+          },
+          cvv: {
+            required: "Please enter your CVV.",
+            digits: "Please enter only digits for your CVV.",
+            minlength: "CVV must be 3 or 4 digits.",
+            maxlength: "CVV must be 3 or 4 digits."
+          },
+          terms: {
+            required: "You must accept the terms to proceed."
+          }
+        },
+        // Highlight error fields and place error messages
+        errorElement: "span", // Use a span for error messages
+        errorClass: "error", // Class for error messages
+        highlight: function (element, errorClass, validClass) {
+          $(element).addClass(errorClass).removeClass(validClass);
+          $(element).closest('.form-group').find('label').addClass('error-label'); // Optional: style label
+        },
+        unhighlight: function (element, errorClass, validClass) {
+          $(element).removeClass(errorClass).addClass(validClass);
+          $(element).closest('.form-group').find('label').removeClass('error-label'); // Optional: style label
+        },
+        errorPlacement: function (error, element) {
+          if (element.attr("name") == "terms") {
+            error.insertAfter(element.parent()); // Place error after the checkbox's parent div
+          } else if (element.hasClass("select__input")) {
+            error.insertAfter(element); // <-- place error directly after the select
+          }
+          else {
+            error.insertAfter(element); // Default: place error after the input
+          }
+        },
+        submitHandler: function (form) {
+          window.location.href = "thank-you.html";
+        }
+      });
+    });
+
+  </script>
+</body>
+
+</html>

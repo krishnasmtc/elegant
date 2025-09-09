@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Elegant Jewellery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+ <link href="images/favicon.png" rel="icon" type="image/x-icon">
+  <!-- ========== fonts ========== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <!-- ========= ============ ==========-->
+  <!-- ========== fontawesome ========== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- ========= ============ ==========-->
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- style CSS -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+ <!-- header start -->
+  <header class="header">
+    <div class="container">
+      <!-- Navigation (used for both desktop and mobile) -->
+      <div class="menu">
+        <nav class="nav" id="navMenu">
+          <!-- Close icon (only visible on mobile) -->
+          <button class="close-btn" onclick="toggleMenu()">
+            <i class="fas fa-times"></i>
+          </button>
+            <ul>
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <!-- Logo -->
+        <div class="logo">
+          <a href="index.html"><img src="images/logo.svg" alt="logo" /></a>
+        </div>
+        <!-- Icons and Menu Toggle -->
+        <div class="icons">
+            <div class="cart-wrapper">
+            <a href="cart.html"><img src="images/shopbag.svg" alt="shopping bag" /></a>
+            <span class="badge">0</span>
+          </div>
+          <button class="menu-toggle" onclick="toggleMenu()" id="menuBtn">
+            <i class="fas fa-bars" id="menuIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- header end -->
+  <!-- Overlay -->
+  <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+  <!-- header end -->
+  <!-- hero start -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="sec_left">
+        <div class="swiper-container mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="images/hero-1.jpg" srcset="images/hero-1.jpg 1x, images/hero-1@2x.jpg 2x" alt="hero banner" />
+            </div>
+            <div class="swiper-slide">
+              <img src="images/hero-2.jpg" srcset="images/hero-2.jpg 1x, images/hero-2@2x.jpg 2x" alt="hero banner" />
+            </div>
+            <div class="swiper-slide">
+              <img src="images/hero-3.jpg" srcset="images/hero-3.jpg 1x, images/hero-3@2x.jpg 2x" alt="hero banner" />
+            </div>
+          </div>
+          <div class="hero-content-left">
+            <div class="content_flex">
+              <div class="content_top content_mobile_none">
+                <h2 class="heading01">
+                  Save Upto <br />
+                  $200
+                </h2>
+
+                <h4 class="banner_subheading">Truly Fashionable</h4>
+              </div>
+              <div class="content_top">
+                <h2 class="heading01">15% Offer</h2>
+
+                <h4 class="banner_subheading">
+                  Glamour’s & Charming <br />
+                  Gold Jewellers
+                </h4>
+                <a href="collection.html" class="btn_primary">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--  -->
+      <div class="sec_right">
+        <div class="hero_right">
+          <div class="top_right">
+            <div class="image-right">
+              <img src="images/hero-4.jpg" srcset="images/hero-4.jpg 1x, images/hero-4@2x.jpg 2x" alt="hero-img" />
+            </div>
+            <div class="hero-content-right">
+              <div class="content_top">
+                <h2 class="heading02">20% Offer</h2>
+                <h2 class="heading02 content_mobile_none">
+                  Glorious <br />
+                  Jewellry
+                </h2>
+                <a href="collection.html" class="btn_primary">Shop Now</a>
+              </div>
+            </div>
+          </div>
+          <!--  -->
+          <div class="bottom_right">
+            <div class="image-right">
+              <img src="images/hero-5.jpg" srcset="images/hero-5.jpg 1x, images/hero-5@2x.jpg 2x" alt="hero-img" />
+            </div>
+            <div class="hero-content-left">
+              <div class="content_flex">
+                <div class="content_top">
+                  <h2 class="heading02">12% Offer</h2>
+                  <h2 class="heading02 content_mobile_none">
+                    Pretty <br />
+                    Wedding Ring
+                  </h2>
+                  <a href="collection.html" class="btn_primary">Shop Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- hero end -->
+  <!-- section next start -->
+  <section class="section-02">
+    <div class="heading-content">
+      <h5 class="sub-heading">ATTRACTIVE JEWELLERY</h5>
+      <h2 class="heading02 heading03">Gorgeous Collections</h2>
+    </div>
+    <div class="info-slider">
+      <!-- Swiper -->
+      <div class="swiper mySwiperinfo">
+        <div class="swiper-wrapper" id="categorySwiper">
+          <!-- <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="images/circle-1.png" alt="jewellry" />
+              </span>
+              <p   class="info_content">CHAIN</p>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="images/circle-2.png" alt="jewellry" />
+              </span>
+              <p  class="info_content">EAR HOOKS</p>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="images/circle-3.png" alt="jewellry" />
+              </span>
+              <p  class="info_content">ACCESSSORIES</p>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="images/circle-4.png" alt="jewellry" />
+              </span>
+              <p href="#" class="info_content">BRACELETS</p>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="images/circle-5.png" alt="jewellry" />
+              </span>
+              <p   class="info_content">RING</p>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="images/circle-6.png" alt="jewellry" />
+              </span>
+              <p   class="info_content">PEARL JEWELLERY</p>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="images/circle-7.png" alt="jewellry" />
+              </span>
+              <p   class="info_content">BRACELETS</p>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="images/circle-3.png" alt="jewellry" />
+              </span>
+              <p   class="info_content">ACCESSSORIES</p>
+            </a>
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- section next start -->
+  <section class="section03">
+    <div class="container">
+      <div class="sec_row">
+        <div class="col-4">
+          <h2 class="heading02 heading03">Artistry and Inspiration</h2>
+          <p>
+            Discover a selection that blends the latest trends with timeless
+            styles. Our collection offers versatile pieces that elevate your
+            wardrobe.
+          </p>
+          <a href="collection.html" class="btn_primary">Shop Now</a>
+        </div>
+        <div class="col-8">
+          <div class="sec3-flex-box">
+            <div class="sec3-left">
+              <div class="sec3-top">
+                <span class="sec3-zoom">
+                  <img src="images/art-1.jpg" srcset="images/art-1.jpg 1x, images/art-1@3x.jpg 3x"
+                    alt="Artistry and Inspiration" /></span>
+                <span class="sec3-zoom">
+                  <img src="images/art-2.jpg" srcset="images/art-2.jpg 1x, images/art-2@3x.jpg 3x"
+                    alt="Artistry and Inspiration" /></span>
+              </div>
+              <div class="sec3-bottom">
+                <span class="sec3-zoom">
+                  <img src="images/art-3.jpg" srcset="images/art-3.jpg 1x, images/art-3@3x.jpg 3x"
+                    alt="Artistry and Inspiration" />
+                </span>
+              </div>
+            </div>
+            <div class="sec3-right">
+              <div class="sec3-bottom">
+                <span class="sec3-zoom">
+                  <img src="images/art-4.jpg" srcset="images/art-4.jpg 1x, images/art-4@3x.jpg 3x"
+                    alt="Artistry and Inspiration" />
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- section next start -->
+  <section class="section04">
+    <div class="container">
+      <div class="sec_row">
+        <div class="col-12">
+          <div class="heading-content">
+            <h5 class="sub-heading">DAZZLING AND SPRAKLING</h5>
+            <h2 class="heading02 heading03">Astonishing Jewels Collection</h2>
+          </div>
+          <div class="product-item-all" id="productContainer"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- section next start -->
+  <section class="section05 ">
+
+    <div class="container">
+      <div class="sec_row">
+        <div class="sec_left">
+          <div class="necklace-box heading-content">
+            <h5 class="sub-heading">STUNNING JEWELS</h5>
+            <h2 class="heading02 heading03 text-white">For Precious <br>
+              Women</h2>
+            <p class="text-white">
+              Elevate your elegance with stunning jewels crafted exclusively for the precious woman you are. Where
+              timeless beauty meets radiant strength — our jewels are made to celebrate precious women.
+            </p>
+            <a href="collection.html" class="btn_primary btn_white">Shop Now</a>
+          </div>
+        </div>
+        <div class="necklace-image">
+          <div class="pulse-img"> <img src="images/chain-pulse.png" alt="jewellert" class="animi-pluse"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- section next start -->
+  <section class="section06 ">
+    <div class="container">
+      <div class="sec_row">
+        <div class="heading-content">
+          <h5 class="sub-heading">TESTIMONIALS</h5>
+          <h2 class="heading02 heading03">Positive Client Feedback</h2>
+          <div class="quote"><img src="images/quote.svg" alt="quote"></div>
+        </div>
+        <!-- Swiper -->
+        <div class="swiper mySwiperTestimonial">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="testimonial-content">
+                <p>"Absolutely breathtaking pieces! I purchased a diamond necklace for my anniversary, and it was even
+                  more exquisite in person. The craftsmanship, attention to detail, and personalized service made the
+                  entire experience unforgettable."</p>
+                <div>
+                  <h5 class="name">Andre Maria </h5>
+                  <p class="name"> Lawyer</p>
+                </div>
+                <div class="stars no-color with-color"><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-content">
+                <p>"I was blown away by the beauty of the engagement ring I purchased. The sparkle, the setting, the
+                  presentation—every detail was perfection. It felt like a custom-made piece crafted just for us.
+                  Exceptional craftsmanship and outstanding service!"</p>
+                <div>
+                  <h5 class="name">Mrs Jones</h5>
+                  <p class="name"> Architecture</p>
+                </div>
+                <div class="stars no-color with-color"><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-content">
+                <p>"Absolutely in love with my new earrings! They’re even more radiant than the photos. From the first
+                  inquiry to the moment I opened the box, the service was thoughtful and professional. A luxurious
+                  experience that I’ll gladly return to."</p>
+                <div>
+                  <h5 class="name">Monalipa Andrew</h5>
+                  <p class="name"> Student </p>
+                </div>
+                <div class="stars no-color with-color"><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-content">
+                <p>"This was my first purchase from here, and I’m beyond impressed. The ruby pendant I ordered for my
+                  wife’s milestone celebration left her speechless. The quality and artistry are second to none—truly
+                  heirloom-worthy jewelry."</p>
+                <div>
+                  <h5 class="name">Dr. Janefer Lopaz</h5>
+                  <p class="name"> Doctor </p>
+                </div>
+                <div class="stars no-color with-color"><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- section next start -->
+  <section class="section07 ">
+    <div class="container">
+      <div class="sec_row">
+        <div class="heading-content">
+          <h5 class="sub-heading">NEWS AND BLOGS</h5>
+          <h2 class="heading02 heading03">Jewelry Articles</h2>
+        </div>
+        <div class="blog-container">
+          <div class="blog-box">
+            <div class="blog-header">
+              <img src="images/blog-1.jpg" alt="blog-img">
+            </div>
+            <div class="blog-body">
+              <div class="date">02 January</div>
+              <p class="blog-info">Jewelry has long been a symbol of beauty, status, and personal expression. From
+                delicate gold chains to bold gemstone rings, each piece tells a story—whether it’s a family heirloom
+                passed down through generations or a new accessory chosen to complete an outfit.</p>
+
+
+              <a href="blog.html" class="blog-footer">Read More</a>
+            </div>
+          </div>
+          <div class="blog-box">
+            <div class="blog-header">
+              <img src="images/blog-2.jpg" alt="blog-img">
+            </div>
+            <div class="blog-body">
+              <div class="date">23 March</div>
+              <p class="blog-info">Beyond adornment, jewelry holds emotional value, marking life’s milestones like
+                engagements, anniversaries, and achievements. It reflects cultural</p>
+
+              <a href="blog.html" class="blog-footer">Read More</a>
+            </div>
+          </div>
+          <div class="blog-box">
+            <div class="blog-header">
+              <img src="images/blog-3.jpg" alt="blog-img">
+            </div>
+            <div class="blog-body">
+              <div class="date">23 June</div>
+              <p class="blog-info">Whether handcrafted or high-end, minimalist or ornate, jewelry continues to captivate
+                us with its ability to blend artistry, craftsmanship, and meaning into wearable treasures.</p>
+
+              <a href="blog.html" class="blog-footer">Read More</a>
+            </div>
+          </div>
+          <div class="blog-box">
+            <div class="blog-header">
+              <img src="images/blog-4.jpg" alt="blog-img">
+            </div>
+            <div class="blog-body">
+              <div class="date">2nd January</div>
+              <p class="blog-info">Each piece tells a story—whether it’s a family heirloom passed down through
+                generations or a new accessory chosen to complete an outfit.</p>
+
+              <a href="blog.html" class="blog-footer">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- section next start -->
+  <section class="section08">
+    <div class="social-flex">
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-1.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-2.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-3.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-4.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-5.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- footer start -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer_top">
+        <div class="footer_flex_item">
+          <a href="#">About Us</a>
+          <p>We’re here to bring products that add value to your life. Every item is carefully chosen with
+            your needs in mind, making your everyday a little better. Thank you for trusting us.</p>
+        </div>
+        <div class="footer_flex_item">
+          <a href="#">Here for You, Always!</a>
+          <p>If you have any questions about our products or services please don't hesitate to reach out.</p>
+        </div>
+        <div class="footer_flex_item">
+          <a href="#">Policies &amp; Info</a>
+          <p>Earn about our policies on shipping, returns, and privacy to shop with confidence.</p>
+          <ul>
+            <li><a href="refund.html">Refund Policy</a></li>
+            <li><a href="shipping.html">Shipping Policy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <p class="copyright">© 2025 Elegant Jewelry All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- footer end -->
+   <!-- sign-in modal -->
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Dark overlay for mobile menu -->
+  <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+  <script src="js/custom.js"></script>
+  <script src="js/data.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // category section dynamic from product json
+      const categoryWrapper = document.getElementById("categorySwiper");
+      // Step 1: Extract unique categories and a sample image
+      const categoryMap = {};
+      window.productData.forEach(product => {
+        const cat = product.category.toUpperCase();
+        if (!categoryMap[cat]) {
+          categoryMap[cat] = product.image; // Use first product's image in that category
+        }
+      });
+      // Step 2: Create the category slider HTML
+      for (const [name, img] of Object.entries(categoryMap)) {
+        categoryWrapper.innerHTML += `
+          <div class="swiper-slide">
+            <a href="collection.html" class="card-box">
+              <span class="jwl"><img src="${img}" alt="${name}" /></span>
+              <p class="info_content">${name}</p>
+            </a>
+          </div>
+        `;
+      }
+
+    // product section dynamic from product json
+    const container_home = document.getElementById("productContainer");
+    container_home.innerHTML = "";
+    const productsToShow = window.productData.slice(0, 8);
+    productsToShow.forEach(product => {
+      const html = `
+        <div class="product-item-one">
+          <div class="ratio">
+            <a href="product-detail.html?id=${product.id}" class="image-container">
+              <img src="${product.image}" alt="Original Image" class="original-image">
+              <img src="${product.hoverImage}" alt="Hover Image" class="hover-image">
+            </a>
+          </div>
+          <div class="product-info">
+            <a href="#"> ${product.name} </a>
+            <p class="price"> From $${product.price.toFixed(2)} </p>
+          </div>
+        </div>
+      `;
+      container_home.innerHTML += html;
+    });
+
+
+    });
+  </script>
+
+</body>
+</html>

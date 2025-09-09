@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Product details</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+ <link href="images/favicon.png" rel="icon" type="image/x-icon">
+  <!-- ========== fonts ========== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <!-- ========= ============ ==========-->
+  <!-- ========== fontawesome ========== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- ========= ============ ==========-->
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- style CSS -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+ <!-- header start -->
+  <header class="header">
+    <div class="container">
+      <!-- Navigation (used for both desktop and mobile) -->
+      <div class="menu">
+        <nav class="nav" id="navMenu">
+          <!-- Close icon (only visible on mobile) -->
+          <button class="close-btn" onclick="toggleMenu()">
+            <i class="fas fa-times"></i>
+          </button>
+            <ul>
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <!-- Logo -->
+        <div class="logo">
+          <a href="index.html"><img src="images/logo.svg" alt="logo" /></a>
+        </div>
+        <!-- Icons and Menu Toggle -->
+        <div class="icons">
+            <div class="cart-wrapper">
+            <a href="cart.html"><img src="images/shopbag.svg" alt="shopping bag" /></a>
+            <span class="badge">0</span>
+          </div>
+          <button class="menu-toggle" onclick="toggleMenu()" id="menuBtn">
+            <i class="fas fa-bars" id="menuIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- header end -->
+  <!-- Overlay -->
+  <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+  <!-- header end -->
+  <!-- hero start -->
+  <section class="banner">
+    <div class="container">
+      <div class="sec_row">
+        <div class="content-breadcrumb">
+          <h2 class="heading02">Gorgeous Collections</h2>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> /
+            <span id="breadcrumbProductName"></span>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- hero end -->
+
+  <!-- Top Slider Section Start Here -->
+  <section class="sale-slider">
+    <div class="container">
+      <div class="sec_row">
+        <div class="sec_left">
+          <div class="swiper sec01_swiper_carousel">
+            <div class="swiper-wrapper"></div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+
+          <div class="seco1_thumb_wrapper">
+            <div thumbsSlider="" class="swiper sec01_swiper_thumb">
+              <div class="swiper-wrapper"></div>
+            </div>
+          </div>
+
+        </div>
+        <div class="sec_right">
+          <div class="info-top-right">
+
+            <h2 class="heading04"> </h2>
+            <h4 class="price"> </h4>
+            <p> </p>
+
+            <div class="product-options">
+              <div class="option-group">
+                <label>Length</label>
+                <div class="options" data-type="length">
+
+                </div>
+              </div>
+
+              <div class="option-group">
+                <label>Purity</label>
+                <div class="options" data-type="purity">
+
+                </div>
+              </div>
+
+              <div class="option-group">
+                <label>Weight</label>
+                <div class="options" data-type="weight">
+
+                </div>
+              </div>
+            </div>
+            <button class="btn_primary shop-now-btn">Add to cart</button>
+            <p class="stock-status" style="display: none; color: red; font-weight: bold; margin: 5.2rem 0;">Out of Stock</p>
+            <div class="visa-info">
+              <img src="images/visa.svg" alt="cards">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Top Slider Section End Here -->
+
+  <!-- section next start -->
+  <section class="section04 prdetails-section03">
+    <div class="container">
+      <div class="sec_row">
+        <div class="col-12">
+          <div class="heading-content">
+            <h2 class="heading02 heading03">Related Products</h2>
+          </div>
+          <div class="product-item-all" id="related-products-container"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section next end -->
+   <!-- section next start -->
+  <section class="section08">
+    <div class="social-flex">
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-1.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-2.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-3.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-4.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-5.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- footer start -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer_top">
+        <div class="footer_flex_item">
+          <a href="#">About Us</a>
+          <p>We’re here to bring products that add value to your life. Every item is carefully chosen with
+            your needs in mind, making your everyday a little better. Thank you for trusting us.</p>
+        </div>
+        <div class="footer_flex_item">
+          <a href="#">Here for You, Always!</a>
+          <p>If you have any questions about our products or services please don't hesitate to reach out.</p>
+        </div>
+        <div class="footer_flex_item">
+          <a href="#">Policies &amp; Info</a>
+          <p>Earn about our policies on shipping, returns, and privacy to shop with confidence.</p>
+          <ul>
+            <li><a href="refund.html">Refund Policy</a></li>
+            <li><a href="shipping.html">Shipping Policy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <p class="copyright">© 2025 Elegant Jewelry All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- footer end -->
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Dark overlay for mobile menu -->
+  <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+  <script src="js/custom.js"></script>
+  <script src="js/data.js"></script>
+  <script>
+    // Get URL parameter
+    function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+
+   
+    function renderProductDetail(product) {
+      const breadcrumbSpan = document.getElementById("breadcrumbProductName");
+      if (breadcrumbSpan) {
+        breadcrumbSpan.textContent = product.name;
+      }
+      document.querySelector("h2.heading04").textContent = product.name;
+      document.querySelector(".price").textContent = `$${product.price}`;
+      document.querySelector(".sec_right p").textContent = product.description || "No description available.";
+
+      renderProductImages(product.images || []);
+
+      const lengthGroup = document.querySelector('[data-type="length"]')?.closest('.option-group');
+      if (product.category === "pendent" && product.length) {
+        renderOptions("length", product.length);
+        if (lengthGroup) lengthGroup.style.display = "block";
+      } else {
+        if (lengthGroup) lengthGroup.style.display = "none";
+      }
+
+      const purityGroup = document.querySelector('[data-type="purity"]')?.closest('.option-group');
+      if (product.purity) {
+        renderOptions("purity", product.purity);
+        if (purityGroup) purityGroup.style.display = "block";
+      } else {
+        if (purityGroup) purityGroup.style.display = "none";
+      }
+
+      const weightGroup = document.querySelector('[data-type="weight"]')?.closest('.option-group');
+      if (product.weight) {
+        renderOptions("weight", product.weight);
+        if (weightGroup) weightGroup.style.display = "block";
+      } else {
+        if (weightGroup) weightGroup.style.display = "none";
+      }
+
+      // Show/hide Add to Cart button or Out of Stock message
+      const cartBtn = document.querySelector(".shop-now-btn");
+      const stockStatus = document.querySelector(".stock-status");
+      if (product.availability === "out-of-stock") {
+        if (cartBtn) cartBtn.style.display = "none";
+        if (stockStatus) stockStatus.style.display = "block";
+      } else {
+        if (cartBtn) cartBtn.style.display = "inline-block";
+        if (stockStatus) stockStatus.style.display = "none";
+      }
+
+    }
+
+    
+    function renderProductImages(images) {
+      const mainSlider = document.querySelector(".sec01_swiper_carousel .swiper-wrapper");
+      const thumbSlider = document.querySelector(".sec01_swiper_thumb .swiper-wrapper");
+      mainSlider.innerHTML = "";
+      thumbSlider.innerHTML = "";
+
+      images.forEach(img => {
+        mainSlider.innerHTML += `<div class="swiper-slide"><img src="${img}" alt="Product Image"></div>`;
+        thumbSlider.innerHTML += `<div class="swiper-slide"><img src="${img}" alt="Product Thumb"></div>`;
+      });
+    }
+
+   
+    function renderOptions(type, options) {
+      const container = document.querySelector(`.options[data-type="${type}"]`);
+      if (!container || !options) return;
+
+      container.innerHTML = options
+        .map((opt, idx) => `<div class="option ${idx === 0 ? "selected" : ""}" data-value="${opt}">${opt}</div>`)
+        .join('');
+
+      const optionElements = container.querySelectorAll('.option');
+      optionElements.forEach(optionEl => {
+        optionEl.addEventListener('click', () => {
+          optionElements.forEach(el => el.classList.remove('selected'));
+          optionEl.classList.add('selected');
+          const selectedValue = optionEl.getAttribute('data-value');
+          console.log(`Selected ${type}:`, selectedValue);
+        });
+      });
+    }
+  
+    // for related product
+    function renderRelatedProducts(currentProduct) {
+      const related = window.productData
+        .filter(p => p.category === currentProduct.category && p.id !== currentProduct.id)
+        .slice(0, 4); // Show max 4 products
+
+      const container = document.getElementById("related-products-container");
+      container.innerHTML = "";
+
+      related.forEach(p => {
+        container.innerHTML += `
+          <div class="product-item-one">
+            <div class="cart-wish">
+              <a href="collection.html?id=${p.id}" class="cart"><i class="fa-solid fa-cart-arrow-down"></i></a>
+            </div>
+            <div class="ratio">
+              <a href="collection.html?id=${p.id}" class="image-container">
+                <img src="${p.images?.[0] || 'images/default.jpg'}" alt="${p.name}" class="original-image">
+                <img src="${p.images?.[1] || p.images?.[0] || 'images/default.jpg'}" alt="${p.name}" class="hover-image">
+              </a>
+            </div>
+            <div class="product-info">
+              <a href="collection.html?id=${p.id}">${p.name}</a>
+              <p class="price">From $${p.price}</p>
+              <div class="stars no-color with-color">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    
+    document.addEventListener("DOMContentLoaded", () => {
+      const productId = getQueryParam("id");
+      const product = window.productData.find(p => p.id == productId);
+
+      if (!product) {
+        document.body.innerHTML = "<h1>Product not found</h1>";
+        return;
+      }
+
+      renderProductDetail(product);
+      renderRelatedProducts(product);
+
+      // Handle Add to Cart
+      const addToCartBtn = document.querySelector(".shop-now-btn");
+      if (addToCartBtn) {
+        addToCartBtn.addEventListener("click", () => {
+          const selectedLength = document.querySelector('[data-type="length"] .option.selected')?.dataset.value || null;
+          const selectedPurity = document.querySelector('[data-type="purity"] .option.selected')?.dataset.value || null;
+          const selectedWeight = document.querySelector('[data-type="weight"] .option.selected')?.dataset.value || null;
+
+          const cartItem = {
+            id: product.id,
+            name: product.name,
+            price: product.price,
+            image: product.images?.[0] || "",
+            category: product.category,
+            length: selectedLength,
+            purity: selectedPurity,
+            weight: selectedWeight,
+            quantity: 1
+          };
+
+          let existingCart = JSON.parse(localStorage.getItem("cartItems")) || [];
+
+          // Check for a matching product with the same selected options
+          const matchIndex = existingCart.findIndex(item =>
+            item.id === cartItem.id &&
+            item.length === cartItem.length &&
+            item.purity === cartItem.purity &&
+            item.weight === cartItem.weight
+          );
+
+          if (matchIndex !== -1) {
+            // Increase quantity if same item with same attributes
+            existingCart[matchIndex].quantity += 1;
+          } else {
+            // Add as new item if different attributes
+            existingCart.push(cartItem);
+          }
+
+          localStorage.setItem("cartItems", JSON.stringify(existingCart));
+          window.location.href = "cart.html";
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>

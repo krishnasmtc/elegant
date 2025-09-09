@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Search Results</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/fontawesome.min.css"/>
+</head>
+<body>
+   <!-- header start -->
+  <header class="header">
+    <div class="container">
+      <!-- Navigation (used for both desktop and mobile) -->
+      <div class="menu">
+        <nav class="nav" id="navMenu">
+          <!-- Close icon (only visible on mobile) -->
+          <button class="close-btn" onclick="toggleMenu()">
+            <i class="fas fa-times"></i>
+          </button>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </nav>
+        <!-- Logo -->
+        <div class="logo">
+          <a href="index.html"><img src="images/logo.svg" alt="logo" /></a>
+        </div>
+        <!-- Icons and Menu Toggle -->
+        <div class="icons">
+          <span class="search"> <i class="fas fa-search"></i> </span>
+          <div class="cart-wrapper">
+            <a href="cart.html"><img src="images/shopbag.svg" alt="shopping bag" /></a>
+            <span class="badge">0</span>
+          </div>
+          <button class="menu-toggle" onclick="toggleMenu()" id="menuBtn">
+            <i class="fas fa-bars" id="menuIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="search-results-page">
+    <div class="container">
+      <h2 class="heading02">Search Results for: <span id="search-query-text"></span></h2>
+      <div id="search-results" class="product-grid"></div>
+    </div>
+  </main>
+
+   <!-- footer start -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer_top">
+        <div class="footer_flex_item">
+          <a href="#">About Us</a>
+          <p>We’re here to bring products that add value to your life. Every item is carefully chosen with
+            your needs in mind, making your everyday a little better. Thank you for trusting us.</p>
+        </div>
+        <div class="footer_flex_item">
+          <a href="#">Here for You, Always!</a>
+          <p>If you have any questions about our products or services please don't hesitate to reach out.</p>
+        </div>
+        <div class="footer_flex_item">
+          <a href="#">Policies &amp; Info</a>
+          <p>Earn about our policies on shipping, returns, and privacy to shop with confidence.</p>
+          <ul>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <p class="copyright">© 2025 Elegant Jewelry All rights reserved.</p>
+      </div>
+
+    </div>
+
+  </footer>
+  <!-- footer end -->
+     <script src="js/data.js"></script> 
+  <script src="js/search.js"></script>
+</body>
+</html>

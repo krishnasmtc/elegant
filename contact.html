@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+ <link href="images/favicon.png" rel="icon" type="image/x-icon">
+  <!-- ========== fonts ========== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <!-- ========= ============ ==========-->
+  <!-- ========== fontawesome ========== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- ========= ============ ==========-->
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- style CSS -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+ <!-- header start -->
+  <header class="header">
+    <div class="container">
+      <!-- Navigation (used for both desktop and mobile) -->
+      <div class="menu">
+        <nav class="nav" id="navMenu">
+          <!-- Close icon (only visible on mobile) -->
+          <button class="close-btn" onclick="toggleMenu()">
+            <i class="fas fa-times"></i>
+          </button>
+            <ul>
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <!-- Logo -->
+        <div class="logo">
+          <a href="index.html"><img src="images/logo.svg" alt="logo" /></a>
+        </div>
+        <!-- Icons and Menu Toggle -->
+        <div class="icons">
+            <div class="cart-wrapper">
+            <a href="cart.html"><img src="images/shopbag.svg" alt="shopping bag" /></a>
+            <span class="badge">0</span>
+          </div>
+          <button class="menu-toggle" onclick="toggleMenu()" id="menuBtn">
+            <i class="fas fa-bars" id="menuIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- header end -->
+    <!-- hero start -->
+    <section class="banner">
+      <div class="container">
+        <div class="sec_row">
+          <div class="content-breadcrumb">
+            <h2 class="heading02"> Contact us</h2>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Home</a> /
+              <span>contact us</span>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- hero end -->
+      <section class="section-contact">
+        <div class="container">
+          <div class="sec_row">
+            <div class="col-12">
+            <div class="form-flex">
+            <div class="left-contact">
+              <form id="contactForm">
+      <div class="form-c">
+          <h5 class="contact-heading">Contact Information</h5>
+        <div class="form-group-flex">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" name="fname" id="fname" placeholder="John" required>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" name="lname" id="lname" placeholder="Doe" required>
+          </div>
+        </div>
+        <div class="form-group-flex">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="abc@gmail.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" name="phone" id="phone" placeholder="111-333-999" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5" class="form-control" placeholder="Type your message here..." required></textarea>
+        </div>
+      </div>
+      <button class="btn_primary send-msg" type="submit">Send Message</button>
+    <div id="formAlert" style="margin-top: 1rem; color: green; font-weight: bold;"></div>
+    </form>
+
+              
+                </div>
+            <div class="right-contact">
+            <h5 class="contact-heading text-white">Contact Information</h5>
+            <p>Say something to start a live chat!</p>
+            <ul class="contact">
+              <li><a href="tel:+10123456789">&nbsp;<i class="fa-solid fa-phone"></i>  +1012 3456 789 </a></li>
+              <li><a href="mailto:elegant_jewells@gmail.com">&nbsp;<i class="fa-solid fa-envelope"></i>  elegant_jewells@gmail.com </a></li>
+              <li> &nbsp;<i class="fa-solid fa-location-dot"></i> 132 Dartmouth Street Boston,   Massachusetts 02156 United States </li>
+            </ul>
+            </div>
+          </div>  
+          </div>
+          </div>
+          </div>
+      </section>
+
+  <!-- footer start -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer_top">
+          <div class="footer_flex_item">
+            <a href="about.html">About Us</a>
+            <p>We’re here to bring products that add value to your life. Every item is carefully chosen with
+              your needs in mind, making your everyday a little better. Thank you for trusting us.</p>
+          </div>
+          <div class="footer_flex_item">
+            <a href="contact.html">Here for You, Always!</a>
+            <p>If you have any questions about our products or services please don't hesitate to reach out.</p>
+          </div>
+          <div class="footer_flex_item">
+            <a href="privacy.html">Policies &amp; Info</a>
+            <p>Earn about our policies on shipping, returns, and privacy to shop with confidence.</p>
+            <ul>
+              <li><a href="refund.html">Refund Policy</a></li>
+              <li><a href="shipping.html">Shipping Policy</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer_bottom">
+          <p class="copyright">© 2025 Elegant Jewelry All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  <!-- footer end -->
+     <!-- jQuery -->
+      <script src="js/custom.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- jQuery Validation Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+  <!-- Optional: Additional methods for validation (e.g., credit card, phone) -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/additional-methods.min.js"></script>
+  <script>
+    $(document).ready(function () {
+    $("#contactForm").validate({
+      rules: {
+        fname: {
+          required: true,
+          minlength: 2
+        },
+        lname: {
+          required: true,
+          minlength: 2
+        },
+        email: {
+          required: true,
+          email: true
+        },
+        phone: {
+          required: true,
+          pattern: /^\+?[0-9\s\-]{7,20}$/
+        },
+        message: {
+          required: true,
+          minlength: 10
+        }
+      },
+      messages: {
+        fname: {
+          required: "Please enter your first name.",
+          minlength: "First name must be at least 2 characters."
+        },
+        lname: {
+          required: "Please enter your last name.",
+          minlength: "Last name must be at least 2 characters."
+        },
+        email: {
+          required: "Please enter your email.",
+          email: "Enter a valid email address."
+        },
+        phone: {
+          required: "Please enter your phone number.",
+          pattern: "Enter a valid phone number."
+        },
+        message: {
+          required: "Please enter your message.",
+          minlength: "Message must be at least 2 characters long."
+        }
+      },
+      errorElement: "span",
+      errorClass: "error",
+      highlight: function (element) {
+        $(element).addClass("error");
+      },
+      unhighlight: function (element) {
+        $(element).removeClass("error");
+      },
+     submitHandler: function (form) {
+      // Show alert below submit button
+      $("#formAlert").text("Form submitted successfully!");
+
+      // Optional: Clear the form after submission
+      form.reset();
+
+      // Optional: Hide alert after few seconds
+      setTimeout(() => {
+        $("#formAlert").fadeOut("slow", function () {
+          $(this).text("").show(); // Reset alert
+        });
+      }, 4000);
+    }
+    });
+  });
+
+  </script>
+</body>
+</html>

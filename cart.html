@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+ <link href="images/favicon.png" rel="icon" type="image/x-icon">
+  <!-- ========== fonts ========== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <!-- ========= ============ ==========-->
+  <!-- ========== fontawesome ========== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- ========= ============ ==========-->
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <!-- style CSS -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+<!-- header start -->
+  <header class="header">
+    <div class="container">
+      <!-- Navigation (used for both desktop and mobile) -->
+      <div class="menu">
+        <nav class="nav" id="navMenu">
+          <!-- Close icon (only visible on mobile) -->
+          <button class="close-btn" onclick="toggleMenu()">
+            <i class="fas fa-times"></i>
+          </button>
+            <ul>
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <!-- Logo -->
+        <div class="logo">
+          <a href="index.html"><img src="images/logo.svg" alt="logo" /></a>
+        </div>
+        <!-- Icons and Menu Toggle -->
+        <div class="icons">
+            <div class="cart-wrapper">
+            <a href="cart.html"><img src="images/shopbag.svg" alt="shopping bag" /></a>
+            <span class="badge">0</span>
+          </div>
+          <button class="menu-toggle" onclick="toggleMenu()" id="menuBtn">
+            <i class="fas fa-bars" id="menuIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- header end -->
+  <!-- Overlay -->
+  <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+  <!-- header end -->
+  <!-- hero start -->
+  <section class="banner">
+    <div class="container">
+      <div class="sec_row">
+        <div class="content-breadcrumb">
+          <h2 class="heading02"> Your Shipping Cart</h2>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> /
+            <span>your shipping cart</span>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- hero end -->
+
+
+  <!-- section next start -->
+  <section class="cart-detail">
+    <div class="container">
+      <div class="sec_row">
+        <div class="col-12"></div>
+      </div>
+   </div>
+  </section>
+
+  <!-- section next start -->
+  <section class="section08">
+    <div class="social-flex">
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-1.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-2.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-3.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-4.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+      <a href="https://www.instagram.com/" class="social-box">
+        <div class="insta-face">
+          <img src="images/insta-5.jpg" alt="insta-icon-face">
+        </div>
+        <img src="images/insta-icon.svg" alt="insta-icon" class="insta-icon">
+      </a>
+    </div>
+  </section>
+  <!-- section next end -->
+  <!-- footer start -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer_top">
+        <div class="footer_flex_item">
+          <a href="#">About Us</a>
+          <p>We’re here to bring products that add value to your life. Every item is carefully chosen with
+            your needs in mind, making your everyday a little better. Thank you for trusting us.</p>
+        </div>
+        <div class="footer_flex_item">
+          <a href="#">Here for You, Always!</a>
+          <p>If you have any questions about our products or services please don't hesitate to reach out.</p>
+        </div>
+        <div class="footer_flex_item">
+          <a href="#">Policies &amp; Info</a>
+          <p>Earn about our policies on shipping, returns, and privacy to shop with confidence.</p>
+          <ul>
+            <li><a href="refund.html">Refund Policy</a></li>
+            <li><a href="shipping.html">Shipping Policy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <p class="copyright">© 2025 Elegant Jewelry All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- footer end -->
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Dark overlay for mobile menu -->
+  <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+  <script src="js/custom.js"></script>
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  renderCart();
+});
+
+function renderCart() {
+  const cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+  const container = document.querySelector(".cart-detail .sec_row .col-12");
+  container.innerHTML = ""; // Clear existing content
+
+  let subtotal = 0;
+
+  cartItems.forEach((item, index) => {
+    const itemTotal = item.price * item.quantity;
+    subtotal += itemTotal;
+
+    const itemHTML = `
+      <div class="top-row" data-index="${index}">
+        <div class="product-quantity">
+          <div><img src="${item.image}" alt="${item.name}" class="added-product"></div>
+          <div class="row-right">
+            <h6>${item.name}</h6>
+            ${item.purity ? `<p class="purity">Purity: ${item.purity}</p>` : ""}
+            ${item.length ? `<p class="length">Length: ${item.length}</p>` : ""}
+            ${item.weight ? `<p class="weight">Weight: ${item.weight}</p>` : ""}
+          </div>
+        </div>
+        <div class="row-right">
+          <div class="quantity-control">
+            <button class="qty-btn" onclick="changeQty(${index}, -1)"><i class="fa-solid fa-minus"></i></button>
+            <span class="qty">${item.quantity}</span>
+            <button class="qty-btn" onclick="changeQty(${index}, 1)"><i class="fa-solid fa-plus"></i></button>
+          </div>
+          <button class="delete-btn" onclick="deleteItem(${index})">
+            <i class="fa-solid fa-trash-can"></i>
+          </button>
+        </div>
+        <div class="row-right">
+          <h4 class="total-price">$${(itemTotal).toFixed(2)}</h4>
+        </div>
+      </div>
+    `;
+
+    container.innerHTML += itemHTML;
+  });
+
+  // Append bottom-row
+  container.innerHTML += `
+    <div class="bottom-row">
+      <div class="sub-total">
+        <p>Subtotal</p>
+        <p class="subtotal-price">$${subtotal.toFixed(2)}</p>
+      </div>
+      <button class="btn_primary checkout">CHECK OUT</button>
+    </div>
+    <button class="btn_primary shop">CONTINUE SHOPPING</button>
+  `;
+
+  // Add redirect functionality
+  document.querySelector(".checkout").onclick = () => window.location.href = "checkout.html";
+  document.querySelector(".shop").onclick = () => window.location.href = "index.html";
+}
+
+function changeQty(index, delta) {
+  const cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+  if (!cartItems[index]) return;
+
+  cartItems[index].quantity += delta;
+  if (cartItems[index].quantity < 1) {
+    cartItems[index].quantity = 1;
+  }
+
+  localStorage.setItem("cartItems", JSON.stringify(cartItems));
+  renderCart();
+}
+
+function deleteItem(index) {
+  const cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+  cartItems.splice(index, 1);
+  localStorage.setItem("cartItems", JSON.stringify(cartItems));
+  renderCart();
+}
+</script>
+
+</body>
+
+</html>
